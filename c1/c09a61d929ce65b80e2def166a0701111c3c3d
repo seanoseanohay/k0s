@@ -1,0 +1,14 @@
+docs/build-custom-image.md
+  h_a187b1a47af8c8 21-23,81,92-96
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "c1c09a61d929ce65b80e2def166a0701111c3c3d",
+  "prompts": {},
+  "humans": {
+    "h_a187b1a47af8c8": {
+      "author": "Lawrence Lee Keener <lawrence@replicated.com>"
+    }
+  }
+}

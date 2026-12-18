@@ -1,0 +1,35 @@
+inttest/common/cnistatus.go
+  s_fbcfffa82904b2::t_8eced3f6f3a6ba 1-50
+cmd/controller/controller.go
+  s_fbcfffa82904b2::t_4edeb43236c79b 465
+inttest/calico/calico_test.go
+  s_fbcfffa82904b2::t_29544dd0a83d5b 80-82,100
+  s_fbcfffa82904b2::t_6608dac572b2c7 101
+pkg/component/status/cni.go
+  s_fbcfffa82904b2::t_ffdb4bcb96dc48 46-54,56
+inttest/kuberouter/kuberouter_hairpin_test.go
+  s_fbcfffa82904b2::t_29544dd0a83d5b 64-66,84
+  s_fbcfffa82904b2::t_a0a9d6fdba43c1 85
+pkg/component/status/cni_test.go
+  s_fbcfffa82904b2::t_1d039b6ee34c96 132-139
+  s_fbcfffa82904b2::t_683801ad37725a 222-232
+pkg/component/status/status.go
+  s_fbcfffa82904b2::t_54afb6b555b2b0 145
+  s_fbcfffa82904b2::t_9b52cf9a2c43e8 38-40
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "a2c8543b9fe8605c210dba6d7aebdcaa8aa087d3",
+  "prompts": {},
+  "sessions": {
+    "s_fbcfffa82904b2": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "ee1c4f1c-b375-40dd-b7e8-a790cb20ca4c",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "Lawrence Lee Keener <lawrence@replicated.com>"
+    }
+  }
+}
